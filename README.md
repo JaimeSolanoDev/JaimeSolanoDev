@@ -111,3 +111,22 @@ Project documentation and repositories are being prepared for publication.
 <p align="center">
   <b>Turning ideas into technology, and technology into value.</b>
 </p>
+
+
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=JaimeSolanoDev&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaimeSolanoDev&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JaimeSolanoDev&theme=tokyonight&hide_border=true"/>
+</p>
